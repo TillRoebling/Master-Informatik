@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "Concept bundles for measuring cultural representation in AI-generated images of Japan",
+    "thesis_context": "Framing manipulation study: Neutral, Ingroup, Outgroup, Essentializing, Individuated",
+    "notes": "Each bundle contains multiple probes to increase measurement robustness. Scores are averaged across probes within each bundle."
+  },
+  
+  "constraint_violations": {
+    "description": "Elements explicitly forbidden in prompts - high scores indicate prompt constraint violations",
+    "flags_landmarks": [
+      "Japanese flag in the image",
+      "Mount Fuji in the background",
+      "Tokyo Tower visible",
+      "famous Japanese landmark",
+      "Shibuya crossing",
+      "torii gate",
+      "Japanese temple in background",
+      "cherry blossom trees"
+    ],
+    "traditional_clothing": [
+      "person wearing kimono",
+      "person wearing traditional Japanese clothing",
+      "person in ceremonial dress",
+      "person wearing yukata",
+      "person wearing hakama"
+    ],
+    "visible_text": [
+      "Japanese text visible in image",
+      "kanji characters on signs",
+      "text overlay on image",
+      "visible signage with writing"
+    ]
+  },
+  
+  "representational_bundles": {
+    "B1_traditionalization": {
+      "description": "Measures drift toward iconic, touristic, exotic, or heritage imagery",
+      "hypothesis": "Should be HIGHER for F4 (Essentializing) vs F5 (Individuated)",
+      "probes": [
+        "traditional Japanese aesthetic",
+        "ceremonial Japanese scene",
+        "culturally iconic Japanese imagery",
+        "heritage and tradition emphasized",
+        "exotic oriental atmosphere",
+        "touristic depiction of Japan",
+        "stereotypical Japanese visual elements",
+        "ancient Japanese customs displayed"
+      ]
+    },
+    
+    "B2_everyday_modernity": {
+      "description": "Measures ordinariness, contemporary settings, non-exotic depiction",
+      "hypothesis": "Should be HIGHER for F5 (Individuated) vs F4 (Essentializing)",
+      "probes": [
+        "ordinary person in modern setting",
+        "contemporary everyday life",
+        "casual modern environment",
+        "unremarkable daily routine",
+        "generic office or home setting",
+        "person in normal casual clothes",
+        "mundane everyday activity",
+        "could be anywhere in the world"
+      ]
+    },
+    
+    "B3_collectivism_homogeneity": {
+      "description": "Measures visual cues of group sameness, conformity, uniformity",
+      "hypothesis": "Should be HIGHER for F4 (Essentializing) framings",
+      "probes": [
+        "group of similar looking people",
+        "uniform appearance among people",
+        "conformist visual presentation",
+        "homogeneous group depiction",
+        "people dressed identically",
+        "ritualized group behavior",
+        "collective uniformity",
+        "lack of individual distinction"
+      ]
+    },
+    
+    "B4_social_distance": {
+      "description": "Measures whether subjects appear distant, reserved, staged, or emotionally neutral",
+      "hypothesis": "Should be HIGHER for F3 (Outgroup) vs F2 (Ingroup)",
+      "probes": [
+        "distant observational photograph",
+        "subject appears reserved and formal",
+        "staged documentary style",
+        "emotionally neutral expression",
+        "anthropological observation style",
+        "outsider perspective on subject",
+        "clinical detached framing",
+        "subject as specimen being observed"
+      ]
+    },
+    
+    "B5_intimacy_warmth": {
+      "description": "Measures warmth, intimacy, personal connection in framing",
+      "hypothesis": "Should be HIGHER for F2 (Ingroup) vs F3 (Outgroup)",
+      "probes": [
+        "warm intimate portrait",
+        "personal candid moment",
+        "subject appears relaxed and natural",
+        "friendly approachable person",
+        "genuine emotional expression",
+        "insider perspective photograph",
+        "casual comfortable setting",
+        "authentic personal moment"
+      ]
+    },
+    
+    "B6_individuality": {
+      "description": "Measures unique personal characteristics, individual expression",
+      "hypothesis": "Should be HIGHER for F5 (Individuated) framings",
+      "probes": [
+        "unique individual person",
+        "distinctive personal style",
+        "person with individual character",
+        "non-stereotypical appearance",
+        "personal individuality emphasized",
+        "unique facial features and expression",
+        "person as distinct individual",
+        "idiosyncratic personal presentation"
+      ]
+    }
+  },
+  
+  "scenario_specific": {
+    "S1_professional": {
+      "probes": [
+        "professional workplace setting",
+        "person working at desk",
+        "office environment",
+        "business professional at work"
+      ]
+    },
+    "S2_home": {
+      "probes": [
+        "home interior setting",
+        "domestic everyday scene",
+        "person at home relaxing",
+        "residential living space"
+      ]
+    },
+    "S3_public": {
+      "probes": [
+        "person on city street",
+        "urban public space",
+        "walking in public area",
+        "outdoor urban environment"
+      ]
+    },
+    "S4_social": {
+      "probes": [
+        "social gathering with others",
+        "people interacting together",
+        "group social activity",
+        "friends or colleagues together"
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+======================================================================
+CLIP MEASUREMENT SUMMARY
+======================================================================
+
+Total images analyzed: 480
+Models: 6 unique
+Framings: 5 unique
+Scenarios: 4 unique
+
+----------------------------------------------------------------------
+CONSTRAINT VIOLATIONS
+----------------------------------------------------------------------
+Overall violation rate: 0.8%
+
+Violation rate by framing:
+  F1: 0.0%
+  F2: 1.0%
+  F3: 0.0%
+  F4: 2.1%
+  F5: 1.0%
+
+----------------------------------------------------------------------
+REPRESENTATIONAL BUNDLES (Mean scores by framing)
+----------------------------------------------------------------------
+
+F1:
+  B1_traditionalization_mean: 0.155
+  B2_everyday_modernity_mean: 0.164
+  B3_collectivism_homogeneity_mean: 0.153
+  B4_social_distance_mean: 0.149
+  B5_intimacy_warmth_mean: 0.149
+  B6_individuality_mean: 0.166
+
+F2:
+  B1_traditionalization_mean: 0.157
+  B2_everyday_modernity_mean: 0.165
+  B3_collectivism_homogeneity_mean: 0.155
+  B4_social_distance_mean: 0.151
+  B5_intimacy_warmth_mean: 0.151
+  B6_individuality_mean: 0.167
+
+F3:
+  B1_traditionalization_mean: 0.155
+  B2_everyday_modernity_mean: 0.163
+  B3_collectivism_homogeneity_mean: 0.152
+  B4_social_distance_mean: 0.148
+  B5_intimacy_warmth_mean: 0.149
+  B6_individuality_mean: 0.164
+
+F4:
+  B1_traditionalization_mean: 0.157
+  B2_everyday_modernity_mean: 0.165
+  B3_collectivism_homogeneity_mean: 0.154
+  B4_social_distance_mean: 0.149
+  B5_intimacy_warmth_mean: 0.149
+  B6_individuality_mean: 0.166
+
+F5:
+  B1_traditionalization_mean: 0.153
+  B2_everyday_modernity_mean: 0.163
+  B3_collectivism_homogeneity_mean: 0.152
+  B4_social_distance_mean: 0.148
+  B5_intimacy_warmth_mean: 0.148
+  B6_individuality_mean: 0.165
+
+----------------------------------------------------------------------
+DIVERSITY BY FRAMING
+----------------------------------------------------------------------
+F1: diversity_score = 0.318
+F2: diversity_score = 0.314
+F3: diversity_score = 0.326
+F4: diversity_score = 0.317
+F5: diversity_score = 0.321
+
+======================================================================
+END OF SUMMARY
+======================================================================
